@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**GaneshGawade0019/GaneshGawade0019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ganesh 👋
 
-Here are some ideas to get you started:
+🎓 First-Year B.Tech CSE Student at COEP Technological University, Pune.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer interested in Cloud Computing, AI, Automation and Backend Development.
+
+🌱 Currently learning Python, C++, Git and GitHub.
+
+🚀 Exploring programming through hands-on projects and hackathons.
+
+### Current Focus
+- Building projects and strengthening programming fundamentals.
+- Learning problem-solving and software development.
+- Exploring AI-powered applications and cloud technologies.
+
+### Tech Stack
+- Languages: Python, C++ (Learning)
+- Tools: Git, GitHub, VS Code
+- Currently Exploring: Linux, Backend Development, Cloud Computing
+
+### Goals
+- Build practical projects.
+- Participate in hackathons.
+- Contribute to open-source projects.
+
+*Learning, building and improving every day.*
+
